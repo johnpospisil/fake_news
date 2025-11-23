@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Environment
+.env
+.venv
+tf/
+
+# Data files (too large for git)
+data/raw/*.csv
+data/processed/
+data/features/
+
+# But keep these small files
+!data/raw/dataset_summary.json
+!data/raw/NEXT_STEPS.md
+
+# Models (too large)
+models/*.h5
+models/*.pkl
+models/*.pt
+
+# FakeNewsNet repository (external)
+FakeNewsNet/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+*.out
+nohup.out

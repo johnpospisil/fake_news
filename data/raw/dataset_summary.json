@@ -1,0 +1,42 @@
+{
+  "politifact_fake": {
+    "samples": 432,
+    "columns": [
+      "id",
+      "news_url",
+      "title",
+      "tweet_ids"
+    ],
+    "has_tweets": 392
+  },
+  "gossipcop_fake": {
+    "samples": 5323,
+    "columns": [
+      "id",
+      "news_url",
+      "title",
+      "tweet_ids"
+    ],
+    "has_tweets": 5135
+  },
+  "gossipcop_real": {
+    "samples": 16817,
+    "columns": [
+      "id",
+      "news_url",
+      "title",
+      "tweet_ids"
+    ],
+    "has_tweets": 15759
+  },
+  "politifact_real": {
+    "samples": 624,
+    "columns": [
+      "id",
+      "news_url",
+      "title",
+      "tweet_ids"
+    ],
+    "has_tweets": 409
+  }
+}
